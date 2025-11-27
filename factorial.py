@@ -9,7 +9,5 @@ while True:
         break
     except ValueError:
         print("Ошибка ввода. Пожалуйста, введите целое число.")
-if number == 0 :
-    number = 1
-factorial = reduce(lambda x, y: x * y, range(1, number + 1))
+factorial = reduce(lambda x, y: x * y, range(1, number + 1), 1)
 print(factorial)
